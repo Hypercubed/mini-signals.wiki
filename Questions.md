@@ -13,3 +13,7 @@ Linked lists and v8 optimizations.  One issue impacting other event micro-framew
 # Is it really faster in the real world?
 
 This is the real world... but yeah, benchmarks can be misleading.  See [Performance and benchmarking](https://www.youtube.com/watch?v=65-RbBwZQdU).
+
+# Can I help?
+
+Yes, please try it out, give feedback.  I'd like to make solid decisions in the core API before 1.0.0.
