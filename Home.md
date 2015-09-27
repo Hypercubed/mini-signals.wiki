@@ -4,4 +4,5 @@ For a more in-depth discussion on signals vs. other event/messaging system pleas
 
 - [[Examples]]
 - [[Comparison between mini signals v1.0 and js signals v1.0]]
+- [[API Documentation|API]]
 - [[Questions]]
