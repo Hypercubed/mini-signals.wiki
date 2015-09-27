@@ -33,6 +33,18 @@ signal.dispatch();
 signal.detach(binding);
 ```
 
+## `removeAll` deprecated, use `detachAll`
+
+The `detachAll` method is used to detach all listeners.
+
+### Example
+
+```
+var binding = signal.add(handler);
+signal.dispatch();
+signal.detachAll();
+```
+
 ## `listeners` deprecated, use `handlers`
 
 ### Example
