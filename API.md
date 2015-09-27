@@ -30,7 +30,6 @@ MiniSignalBinding constructor.
   * [.dispatch()](#MiniSignal+dispatch) ⇒ <code>Boolean</code>
   * [.add(fn)](#MiniSignal+add) ⇒ <code>[MiniSignalBinding](#MiniSignalBinding)</code>
   * [.once(fn)](#MiniSignal+once) ⇒ <code>[MiniSignalBinding](#MiniSignalBinding)</code>
-  * [._addMiniSignalBinding(node)](#MiniSignal+_addMiniSignalBinding) ⇒ <code>[MiniSignalBinding](#MiniSignalBinding)</code>
   * [.detach(node)](#MiniSignal+detach) ⇒ <code>[MiniSignal](#MiniSignal)</code>
   * [.detachAll()](#MiniSignal+detachAll) ⇒ <code>[MiniSignal](#MiniSignal)</code>
 
@@ -80,18 +79,6 @@ Register a new listener that will be executed only once.
 | Param | Type | Description |
 | --- | --- | --- |
 | fn | <code>function</code> | Callback function. |
-
-<a name="MiniSignal+_addMiniSignalBinding"></a>
-### miniSignal._addMiniSignalBinding(node) ⇒ <code>[MiniSignalBinding](#MiniSignalBinding)</code>
-Register a new MiniSignalBinding.
-
-**Kind**: instance method of <code>[MiniSignal](#MiniSignal)</code>  
-**Returns**: <code>[MiniSignalBinding](#MiniSignalBinding)</code> - The MiniSignalBinding node that was added.  
-**Api**: private  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| node | <code>[MiniSignalBinding](#MiniSignalBinding)</code> | MiniSignalBinding node to add. |
 
 <a name="MiniSignal+detach"></a>
 ### miniSignal.detach(node) ⇒ <code>[MiniSignal](#MiniSignal)</code>
