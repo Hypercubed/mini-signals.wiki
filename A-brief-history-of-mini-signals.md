@@ -1,4 +1,4 @@
-# (or Why doesn’t mini-signals have the same API as js-signals)
+## or Why doesn’t mini-signals have the same API as js-signals
 
 Sometime earlier this year I needed an event emitter for a [browser-based game engine](https://github.com/Hypercubed/angular-ecs). After examining a few choices, I settled on [js-signals](https://millermedeiros.github.io/js-signals/). The signals API was much better suited for a game engine then your typical JavaScript event emitter.  After some time, I realized that js-signals had a minor design flaw that caused the v8 engine (the core of chrome and node) to [deoptimize the `dispatch` method](https://github.com/millermedeiros/js-signals/issues/67). In most uses of js-signals, the impact is negligible, but for something like a game engine that could be dispatching events at rates or 60 per second, it was noticeable.
 
